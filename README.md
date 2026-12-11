@@ -12,11 +12,13 @@
   <a href="https://dibya-portfolio-jet.vercel.app/">Engineering portfolio ↗</a>
 </p>
 
-## From optical instruments to battery fleets
+## From optical instruments to battery fleets and applied AI
 
-I started in physics and applied optics, earning the **Dr. Shankar Dayal Sharma Gold Medal at IIT Delhi**. At **ICFO Barcelona**, I worked on biomedical optical diagnostics as a **Marie Skłodowska-Curie FLIGHT Fellow**. That work taught me to ask how a signal was measured, what can distort it, and how to validate the inference. [Read the photonics paper](https://doi.org/10.1364/BOE.538141).
+I started in applied optics at IIT Delhi, where I received the Dr. Shankar Dayal Sharma Gold Medal, named in honour of a former President of India. I went on to work on biomedical optical diagnostics at ICFO Barcelona, then brought the same approach to marine batteries: understand what the signal is telling you, and verify it before acting on it.
 
-I entered the marine battery industry as a **Sales Engineer**, moved into R&D as an **R&D Engineer**, and was promoted to **Mid-Level Battery Data Analytics Engineer**. I still ask the same questions about how signals are measured and what can distort them. When a cell behaves differently, I want to know whether it’s a change in battery health or a result of load, temperature, or how the data was collected. I build tools that help engineers make that call from operational telemetry.
+At AYK Energy, I’ve built and deployed 10 internal tools that I manage in production. They’re used across application engineering, R&D, production, quality and pre-sales. I work directly with the people who use them and handle updates, troubleshooting and support after launch. One example is AYK Tech Desk, a locally hosted generative AI assistant that lets engineers open the cited document beside the answer. Another is the BOM Engineering Workspace, which brought part requests, revisions and approvals into one shared workflow.
+
+Outside AYK, I built and run [BatteryCalculators.com](https://batterycalculators.com/), where I develop public battery calculators and grow the site through SEO. I also orchestrate multi-agent workflows with a Grok bot and work with Claude and OpenAI models for coding, review and evaluation. I test new model capabilities against the work I actually need them to do.
 
 ## Explore my work
 
