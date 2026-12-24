@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/dibya-jyoti-sarangi37"><strong>Connect on LinkedIn ↗</strong></a> ·
   <a href="https://dsarangi7.github.io/Fleet-Battery-Intelligence-Platform/">Fleet dashboard ↗</a> ·
-  <a href="https://dibya-portfolio-jet.vercel.app/">Engineering portfolio ↗</a>
+  <a href="https://dibyajyotisarangi.com/">Engineering portfolio ↗</a>
 </p>
 
 ## From optical instruments to battery fleets and applied AI
@@ -27,7 +27,7 @@ Outside AYK, I built and run [BatteryCalculators.com](https://batterycalculators
 | **Fleet Battery Intelligence** | Explore degradation trends and condition-matched anomaly evidence in a fleet dashboard with synthetic data. [Try the demo](https://dsarangi7.github.io/Fleet-Battery-Intelligence-Platform/) · [Source](https://github.com/dsarangi7/Fleet-Battery-Intelligence-Platform) |
 | **SOC Modelling** | Follow battery state-of-charge estimation from a one-RC circuit model to a two-RC model and an extended Kalman filter, with Python, MATLAB, and Simulink examples. [Source and learning path](https://github.com/dsarangi7/SOC-Modelling) |
 | **Battery Calculators** | I built a free website that helps people estimate battery size and runtime for solar, home backup, RVs, and boats. The site also covers battery cell performance, DC voltage drop and cable losses, and commercial energy storage economics. The calculators run in your browser without an account and show their formulas and worked examples so you can check the results yourself. [Open Battery Calculators](https://batterycalculators.com/) |
-| **BOM, Part Number & ECN Platform** | I moved a 30-engineer R&D team from Excel to one platform for BOMs, part numbers and ECNs. It handled **about 1,000 governed approvals in its first 16 weeks**, and engineers have since had **nearly 1,400 part-number applications decided** through it. The platform ties approved part revisions to ERP workflows so purchasing can use the correct part and revision. [Case study](https://dibya-portfolio-jet.vercel.app/projects/bom-engineering-workspace) |
+| **BOM, Part Number & ECN Platform** | I moved a 30-engineer R&D team from Excel to one platform for BOMs, part numbers and ECNs. It handled **about 1,000 governed approvals in its first 16 weeks**, and engineers have since had **nearly 1,400 part-number applications decided** through it. The platform ties approved part revisions to ERP workflows so purchasing can use the correct part and revision. [Case study](https://dibyajyotisarangi.com/projects/bom-engineering-workspace) |
 
 ### Tools I work with
 
