@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-labelledby="t d">
+  <title id="t">How I put AI into an engineering team</title>
+  <desc id="d">Five steps: what you have, AI reads and drafts, rules check it, an engineer decides, it reaches the work.</desc>
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#071324"/><stop offset="1" stop-color="#142e49"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="214" rx="20" fill="url(#b)" stroke="#285571" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="20" y="30" width="176" height="156" rx="12" fill="#112c45" stroke="#2e6f8c" stroke-width="1.2"/>
+    <text x="35" y="60" fill="#75e9f8" font-size="15" font-weight="700">1</text>
+    <text x="35" y="87" fill="#f2f8ff" font-size="15" font-weight="700">What you have</text>
+    <text x="35" y="115" fill="#c6dfeb" font-size="14.5">Drawings</text>
+    <text x="35" y="136" fill="#c6dfeb" font-size="14.5">Telemetry logs</text>
+    <text x="35" y="157" fill="#c6dfeb" font-size="14.5">Spreadsheets</text>
+    <path d="M200 108h9m-4-5l5 5-5 5" fill="none" stroke="#6aeafa" stroke-width="2"/>
+    <rect x="216" y="30" width="176" height="156" rx="12" fill="#112c45" stroke="#2e6f8c" stroke-width="1.2"/>
+    <text x="231" y="60" fill="#75e9f8" font-size="15" font-weight="700">2</text>
+    <text x="231" y="87" fill="#f2f8ff" font-size="15" font-weight="700">AI reads and drafts</text>
+    <text x="231" y="115" fill="#c6dfeb" font-size="14.5">OCR, local models,</text>
+    <text x="231" y="136" fill="#c6dfeb" font-size="14.5">retrieval from your</text>
+    <text x="231" y="157" fill="#c6dfeb" font-size="14.5">own documents</text>
+    <path d="M396 108h9m-4-5l5 5-5 5" fill="none" stroke="#6aeafa" stroke-width="2"/>
+    <rect x="412" y="30" width="176" height="156" rx="12" fill="#112c45" stroke="#2e6f8c" stroke-width="1.2"/>
+    <text x="427" y="60" fill="#75e9f8" font-size="15" font-weight="700">3</text>
+    <text x="427" y="87" fill="#f2f8ff" font-size="15" font-weight="700">Rules check it</text>
+    <text x="427" y="115" fill="#c6dfeb" font-size="14.5">Physics, tolerances,</text>
+    <text x="427" y="136" fill="#c6dfeb" font-size="14.5">company rules,</text>
+    <text x="427" y="157" fill="#c6dfeb" font-size="14.5">automated tests</text>
+    <path d="M592 108h9m-4-5l5 5-5 5" fill="none" stroke="#6aeafa" stroke-width="2"/>
+    <rect x="608" y="30" width="176" height="156" rx="12" fill="#1b5774" stroke="#6aeafa" stroke-width="2"/>
+    <text x="623" y="60" fill="#75e9f8" font-size="15" font-weight="700">4</text>
+    <text x="623" y="87" fill="#f2f8ff" font-size="15" font-weight="700">An engineer decides</text>
+    <text x="623" y="115" fill="#c6dfeb" font-size="14.5">Evidence sits beside</text>
+    <text x="623" y="136" fill="#c6dfeb" font-size="14.5">the answer. A person</text>
+    <text x="623" y="157" fill="#c6dfeb" font-size="14.5">approves it.</text>
+    <path d="M788 108h9m-4-5l5 5-5 5" fill="none" stroke="#6aeafa" stroke-width="2"/>
+    <rect x="804" y="30" width="176" height="156" rx="12" fill="#112c45" stroke="#2e6f8c" stroke-width="1.2"/>
+    <text x="819" y="60" fill="#75e9f8" font-size="15" font-weight="700">5</text>
+    <text x="819" y="87" fill="#f2f8ff" font-size="15" font-weight="700">It reaches the work</text>
+    <text x="819" y="115" fill="#c6dfeb" font-size="14.5">ERP, MES or the</text>
+    <text x="819" y="136" fill="#c6dfeb" font-size="14.5">customer report</text>
+  </g>
+</svg>
